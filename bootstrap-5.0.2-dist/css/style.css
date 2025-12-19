@@ -1,0 +1,414 @@
+body{
+    height: 100vh;
+    width: 99%;
+}
+.mainsection{
+    border-left: 20px solid gray;
+    border-right: 20px solid gray;
+    overflow: hidden;
+    
+}
+.container-fluid{
+   
+    
+}
+.row{
+  
+}
+.rightcontact{
+   display: flex;
+   flex-direction: column;
+  justify-content: center;
+  
+}
+.rightcontact h3{
+    margin-right: 20px;
+    font-family: sans-serif;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 0;
+    color: rgb(101, 13, 13);
+}
+.rightcontact h1{
+    margin-right: 20px;
+    font-family: sans-serif;
+    font-size: 53px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 0;
+    align-items: start;
+    
+}
+.rightcontact h4{
+    margin-right: 20px;
+    font-family: sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 0;
+}
+.rightcontact hr{
+    border: none;
+    height: 2px;
+    background-color: black;
+    margin-right: 20px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.mynavbar{
+    background-color: rgb(122, 20, 20);
+    height: 100%;
+}
+.mymenubar{
+    color: white;
+    transition: 0.4s ease;
+}
+nav ul a:hover,
+nav ul a.home{
+    background-color: rgb(118, 120, 118);
+}
+.togglebutton{
+    border: none;
+}
+.toggleicon{
+       background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+
+}
+  .myrow{
+    justify-items: center;
+   }
+.box-1{
+
+  
+}
+.box-1 img{
+    width: 100%;
+    height: auto;
+    
+}
+.box-2{
+  
+  background: url(form_bg.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.question{
+    background-color: rgb(122, 20, 20);
+    color: white;
+}
+.question h1{
+    
+font-size: clamp(15px,2.5vw,35px);
+}
+
+.my2row {
+   flex-wrap: nowrap !important;
+}
+
+.about h2{
+    margin-top: -5px;
+   font-size: clamp(14px, 3vw, 25px);
+   margin-bottom: 0;
+}
+.about h2 span {
+  font-weight: bold;
+   font-size: clamp(18px, 3vw, 35px);
+   color: darkblue;
+}
+.paradiv{
+    width: 100%;
+    font-size:clamp(13px,3vw,18px);
+    line-height: normal;
+    margin-bottom: -12px;
+    margin-top: 0;
+}
+.left-group{
+    margin-top: 0;
+    font-size: clamp(9px,2vw,15px);
+}
+
+.confidential img{
+transform: rotate(12deg);
+}
+
+.mytextarea{
+    padding: 2px;
+}
+.privacypara{
+    font-size: clamp(9px,2vw,15px);
+    margin-left: -10px;
+}
+.mybutton1{
+    color: white;
+    font-size: clamp(9px,2vw,15px);
+}
+.mybutton1 button{
+    color: white;
+    background-color:  #75080a;
+    border: none;
+
+}
+
+.chargeone h1{
+    font-size: clamp(18px,3vw,25px);
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 0;
+}
+.chargeone span{
+    color: #75080a;
+}
+.chargeone h2{
+    font-size: clamp(13px,2vw,20px);
+    color: #75080a;
+}
+.chartwo p{
+line-height: 18px;
+font-size: clamp(12px,2vw,15px);
+}
+
+
+.charbutton hr{
+    width: 50%;
+    margin-top: -5px;
+    margin-bottom: -1px;
+    background-color: black;
+    height: 2px;
+    margin-left: 100px;
+}
+.charbutton button{
+    font-size: clamp(11px,2vw,15px);
+    margin-left: 140px;
+    background-color: rgb(122, 20, 20);
+    color: white;
+    border: none;
+    box-shadow: 4px 4px 10px black;
+}
+.mainlawone{
+    padding-bottom: 10px;
+    border-bottom: 2px solid black;
+}
+.mainlaw{
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+}
+.lawone h1{
+    font-size: clamp(18px,3vw,25px);
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 0;
+}
+.lawone span{
+    color: #75080a;
+}
+.lawone p{
+line-height: 18px;
+font-size: clamp(12px,2vw,15px);
+}
+
+.lawbutton1 hr{
+ width: 70%;
+    margin-top: -5px;
+    margin-bottom: -1px;
+    background-color: black;
+    height: 2px;
+   
+}
+.lawbutton1 button{
+     font-size: clamp(11px,2vw,15px);
+   margin-left: 20px;
+    background-color: rgb(122, 20, 20);
+    color: white;
+    border: none;
+    box-shadow: 4px 4px 10px black;
+}
+
+
+
+.resultone h1{
+    font-size: clamp(15px,3vw,25px);
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 0;
+}
+.resultone span{
+    color: #75080a;
+}
+.resultone p{
+line-height: 18px;
+font-size: clamp(12px,2vw,15px);
+}
+
+.resultbutton1 hr{
+ width: 70%;
+    margin-top: -5px;
+    margin-bottom: -1px;
+    background-color: black;
+    height: 2px;
+   
+}
+.resultbutton1 button{
+     font-size: clamp(11px,2vw,15px);
+   margin-left: 20px;
+    background-color: rgb(122, 20, 20);
+    color: white;
+    border: none;
+    box-shadow: 4px 4px 10px black;
+}
+
+
+
+
+.certext h1{
+    font-size: clamp(15px,3vw,25px);
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 0;
+}
+.certext span{
+    color: #75080a;
+}
+.certext p{
+line-height: 18px;
+font-size: clamp(12px,2vw,15px);
+}
+
+
+.certextbutton1 hr{
+ width: 50%;
+    margin-top: -5px;
+    margin-bottom: -1px;
+    background-color: black;
+    height: 2px;
+   
+}
+.certextbutton1 button{
+     font-size: clamp(11px,2vw,15px);
+   margin-left: 20px;
+    background-color: rgb(122, 20, 20);
+    color: white;
+    border: none;
+    box-shadow: 4px 4px 10px black;
+}
+
+
+
+.rightdiv h1{
+    font-size: clamp(15px,3vw,30px);
+    font-family: 'Times New Roman', Times, serif;
+  
+}
+.rightdiv span{
+    color: #75080a;
+}
+
+.bigbutton{
+    height: 80px;
+    
+}
+
+
+.bigbtnimg img{
+    width:100% ;
+}
+
+.duibtn{
+    background-color: rgb(158, 158, 158);
+}
+.dui1 h1{
+    font-size: clamp(15px,3vw,20px);
+    color: white;
+}
+.dui2{
+    padding-top: 20px;
+    padding-right: 10px;
+}
+.dui2 p{
+    font-size: clamp(15px,3vw,18px);
+    color: white;
+    
+}
+.bigbtnshadow img{
+    margin-top:-15px;
+}
+
+
+.learndiv h1{
+    font-size: clamp(15px,3vw,30px);
+    font-family: 'Times New Roman', Times, serif;
+  
+}
+.learndiv span{
+    color: #75080a;
+}
+.menudiv h4{
+    font-size: clamp(15px,3vw,30px);
+color: rgba(147, 148, 149, 0.616);
+padding-top: 30px;
+text-align: center;
+
+}
+.centerdiv{
+    
+    justify-items: center;
+}
+
+.centerdiv h1{
+    font-size: clamp(15px,3vw,30px);
+    font-family: 'Times New Roman', Times, serif;
+  
+}
+.centerdiv p{
+   
+    text-align: justify;
+    font-size: clamp(13px,3vw,18px);
+    font-family: 'Times New Roman', Times, serif;
+  
+}
+.leftdiv h1{
+    font-size: clamp(15px,3vw,30px);
+    font-family: 'Times New Roman', Times, serif;
+  margin-bottom: 0;
+}
+.leftdiv span{
+    color: #75080a;
+}
+.leftdiv p{
+   
+   margin-top: 0;
+    font-size: clamp(13px,2vw,18px);
+}
+.clintbtn{
+    justify-content: center;
+}
+.clintbtn hr{
+    border: none;
+    height: 2px;
+    background-color: black;
+    width: 90%;
+    margin-bottom: 0;
+}
+.clintbtn button{
+    color: white;
+    background-color: rgb(122, 20, 20);
+    border: none;
+    margin-top: 0;
+    margin-left: 50px;
+    font-size: clamp(11px,2vw,15px);
+    box-shadow: 4px 4px 10px black;
+}
+
+.followus hr{
+    border: none;
+    height: 2px;
+    background-color: black;
+    width: 90%;
+    margin-bottom: 0;
+}
+.socialicon{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.redborder{
+    border: none;
+    height: 20px;
+    background: linear-gradient(#bb0406,black);
+}

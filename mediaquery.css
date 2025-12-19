@@ -1,0 +1,70 @@
+@media (max-width: 419px) {
+.rightcontact{
+  align-items: center;
+}
+
+.rightcontact h3{
+   
+    font-size: 20px;
+   
+}
+.rightcontact h1{
+    
+    font-size:43px;
+    
+    
+}
+.rightcontact h4{
+    
+    font-size: 16px;
+    
+}
+
+
+}
+@media (max-width: 353px) {
+.rightcontact{
+  align-items: center;
+}
+
+.rightcontact h3{
+   
+    font-size: 16px;
+   
+}
+.rightcontact h1{
+    
+    font-size:34px;
+    
+    
+}
+.rightcontact h4{
+    
+    font-size: 13px;
+    
+}
+.privacypara{
+    font-size: 7px;
+  
+  }
+  .charbutton button{
+    font-size: 9px;
+    margin-bottom: 10px;
+  }
+.bigbtnshadow img{
+    margin-top:-21px;
+}
+
+
+}
+
+@media (max-width:455px) {
+
+.paradiv p{
+  font-size: 8px;
+}
+
+  .forms input{
+    padding-bottom: -5px;
+  }
+}
