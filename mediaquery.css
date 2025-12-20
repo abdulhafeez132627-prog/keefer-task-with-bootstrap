@@ -1,20 +1,20 @@
 @media (max-width: 419px) {
-.rightcontact{
+.rightcon{
   align-items: center;
 }
 
-.rightcontact h3{
+.rightcon h3{
    
     font-size: 20px;
    
 }
-.rightcontact h1{
+.rightcon h1{
     
     font-size:43px;
     
     
 }
-.rightcontact h4{
+.rightcon h4{
     
     font-size: 16px;
     
@@ -23,27 +23,27 @@
 
 }
 @media (max-width: 353px) {
-.rightcontact{
+.rightcon{
   align-items: center;
 }
 
-.rightcontact h3{
+.rightcon h3{
    
     font-size: 16px;
    
 }
-.rightcontact h1{
+.rightcon h1{
     
     font-size:34px;
     
     
 }
-.rightcontact h4{
+.rightcon h4{
     
     font-size: 13px;
     
 }
-.privacypara{
+.privacyparagraph{
     font-size: 7px;
   
   }
@@ -60,7 +60,7 @@
 
 @media (max-width:455px) {
 
-.paradiv p{
+.paragraphdiv p{
   font-size: 8px;
 }
 

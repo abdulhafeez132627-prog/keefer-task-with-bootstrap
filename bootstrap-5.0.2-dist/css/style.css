@@ -15,13 +15,13 @@ body{
 .row{
   
 }
-.rightcontact{
+.rightcon{
    display: flex;
    flex-direction: column;
   justify-content: center;
   
 }
-.rightcontact h3{
+.rightcon h3{
     margin-right: 20px;
     font-family: sans-serif;
     font-size: 25px;
@@ -29,7 +29,7 @@ body{
     margin-bottom: 0;
     color: rgb(101, 13, 13);
 }
-.rightcontact h1{
+.rightcon h1{
     margin-right: 20px;
     font-family: sans-serif;
     font-size: 53px;
@@ -39,14 +39,14 @@ body{
     align-items: start;
     
 }
-.rightcontact h4{
+.rightcon h4{
     margin-right: 20px;
     font-family: sans-serif;
     font-size: 20px;
     font-weight: bold;
     margin-top: 0;
 }
-.rightcontact hr{
+.rightcon hr{
     border: none;
     height: 2px;
     background-color: black;
@@ -115,7 +115,7 @@ font-size: clamp(15px,2.5vw,35px);
    font-size: clamp(18px, 3vw, 35px);
    color: darkblue;
 }
-.paradiv{
+.paragraphdiv{
     width: 100%;
     font-size:clamp(13px,3vw,18px);
     line-height: normal;
@@ -131,37 +131,37 @@ font-size: clamp(15px,2.5vw,35px);
 transform: rotate(12deg);
 }
 
-.mytextarea{
+.textarea{
     padding: 2px;
 }
-.privacypara{
+.privacyparagraph{
     font-size: clamp(9px,2vw,15px);
     margin-left: -10px;
 }
-.mybutton1{
+.button1{
     color: white;
     font-size: clamp(9px,2vw,15px);
 }
-.mybutton1 button{
+.button1 button{
     color: white;
     background-color:  #75080a;
     border: none;
 
 }
 
-.chargeone h1{
+.charge1 h1{
     font-size: clamp(18px,3vw,25px);
     font-family: 'Times New Roman', Times, serif;
     margin-bottom: 0;
 }
-.chargeone span{
+.charge1 span{
     color: #75080a;
 }
-.chargeone h2{
+.charge1 h2{
     font-size: clamp(13px,2vw,20px);
     color: #75080a;
 }
-.chartwo p{
+.char2 p{
 line-height: 18px;
 font-size: clamp(12px,2vw,15px);
 }
